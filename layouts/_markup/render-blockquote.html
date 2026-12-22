@@ -1,0 +1,14 @@
+{{- if eq .Type "alert" -}}
+  {{- $title := or .AlertTitle (strings.FirstUpper .AlertType) -}}
+  <blockquote class="admonition admonition-{{ .AlertType }}" role="note">
+    <p class="admonition-title">
+      <span class="admonition-icon" aria-hidden="true">{{ partial "admonition-icon.html" .AlertType }}</span>
+      {{ $title }}
+    </p>
+    {{ .Text }}
+  </blockquote>
+{{- else -}}
+  <blockquote>
+    {{ .Text }}
+  </blockquote>
+{{- end -}}

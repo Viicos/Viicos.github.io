@@ -1,0 +1,65 @@
+/* Widen the main content column (PaperMod default: 720px). */
+:root {
+    --main-width: 860px;
+}
+
+/* GitHub-style admonitions (> [!NOTE], [!TIP], [!IMPORTANT], [!WARNING], [!CAUTION]). */
+:root {
+    --admonition-note: 59, 130, 246;
+    --admonition-tip: 34, 197, 94;
+    --admonition-important: 168, 85, 247;
+    --admonition-warning: 234, 179, 8;
+    --admonition-caution: 239, 68, 68;
+}
+
+.post-content .admonition {
+    --admonition-color: var(--admonition-note);
+    margin: var(--content-gap) 0;
+    padding: 0.6em 1em;
+    border: 1px solid rgba(var(--admonition-color), 0.4);
+    border-inline-start: 4px solid rgb(var(--admonition-color));
+    border-radius: var(--radius);
+    background: rgba(var(--admonition-color), 0.07);
+}
+
+.admonition > :first-child { margin-top: 0; }
+.admonition > :last-child { margin-bottom: 0; }
+
+.admonition-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    margin-bottom: 0.4em;
+    font-weight: 700;
+    color: rgb(var(--admonition-color));
+    text-transform: capitalize;
+}
+
+.admonition-icon {
+    display: inline-flex;
+    align-items: center;
+}
+
+/* Space out collapsible <details> blocks from surrounding text (not the TOC). */
+.post-content details:not(.toc) {
+    margin: 1em 0;
+}
+
+.post-content details:not(.toc) > summary {
+    cursor: pointer;
+}
+
+.post-content details:not(.toc)[open] > summary {
+    margin-bottom: 0.5em;
+}
+
+/* Give footnotes some breathing room. */
+.footnotes ol > li + li {
+    margin-top: 0.75em;
+}
+
+.admonition-note { --admonition-color: var(--admonition-note); }
+.admonition-tip { --admonition-color: var(--admonition-tip); }
+.admonition-important { --admonition-color: var(--admonition-important); }
+.admonition-warning { --admonition-color: var(--admonition-warning); }
+.admonition-caution { --admonition-color: var(--admonition-caution); }
