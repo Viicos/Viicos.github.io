@@ -1,8 +1,8 @@
 baseURL = 'https://Viicos.github.io/'
 locale = 'en-us'
-title = 'Technical posts'
+title = "Victorien's posts"
 theme = 'PaperMod'
-copyright = "© 2023 [Viicos](https://github.com/Viicos/)"
+copyright = "© 2026 [Victorien](https://github.com/Viicos/)"
 
 [params]
 showReadingTime = true
@@ -11,7 +11,7 @@ ShowCodeCopyButtons = true
 
 [params.HomeInfoParams]
 Title = "Latest blog posts"
-Content = "Mainly Python and Django"
+Content = ""
 
 [[params.socialIcons]]
 name = "github"
@@ -30,3 +30,6 @@ lineNos = false
 codeFences = true
 guessSyntax = true
 style = "monokai"
+
+[markup.goldmark.parser.attribute]
+block = true
