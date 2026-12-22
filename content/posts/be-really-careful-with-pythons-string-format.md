@@ -3,7 +3,7 @@ title = "Be really careful with Python's string format"
 # Custom layout to support Markdown in the title:
 titleMarkdown = "Be *really* careful with Python's string format"
 date = 2026-12-22
-draft = true
+draft = false
 showToc = true
 comments = true
 description = ''
